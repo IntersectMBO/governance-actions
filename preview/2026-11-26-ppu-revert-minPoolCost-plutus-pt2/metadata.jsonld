@@ -1,0 +1,325 @@
+{
+  "@context": {
+    "@language": "en",
+    "CIP100": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0100/README.md#",
+    "CIP108": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0108/README.md#",
+    "CIP116": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0116/README.md#",
+    "CIP169": "https://github.com/cardano-foundation/CIPs/blob/master/CIP-0169/README.md#",
+    "hashAlgorithm": "CIP100:hashAlgorithm",
+    "body": {
+      "@id": "CIP108:body",
+      "@context": {
+        "references": {
+          "@id": "CIP108:references",
+          "@container": "@set",
+          "@context": {
+            "GovernanceMetadata": "CIP100:GovernanceMetadataReference",
+            "Other": "CIP100:OtherReference",
+            "label": "CIP100:reference-label",
+            "uri": "CIP100:reference-uri",
+            "referenceHash": {
+              "@id": "CIP108:referenceHash",
+              "@context": {
+                "hashDigest": "CIP108:hashDigest",
+                "hashAlgorithm": "CIP100:hashAlgorithm"
+              }
+            }
+          }
+        },
+        "title": "CIP108:title",
+        "abstract": "CIP108:abstract",
+        "motivation": "CIP108:motivation",
+        "rationale": "CIP108:rationale",
+        "onChain": {
+          "@id": "CIP169:onChain",
+          "@context": {
+            "deposit": {
+              "@id": "CIP116:deposit",
+              "@type": "CIP116:UInt64"
+            },
+            "reward_account": {
+              "@id": "CIP116:reward_account",
+              "@type": "CIP116:RewardAddress"
+            },
+            "gov_action": {
+              "@id": "CIP116:GovAction",
+              "@context": {
+                "tag": "CIP116:parameter_change_action",
+                "gov_action_id": {
+                  "@id": "CIP116:gov_action_id",
+                  "@context": {
+                    "transaction_id": {
+                      "@id": "CIP116:transaction_id",
+                      "@type": "CIP116:TransactionHash"
+                    },
+                    "gov_action_index": {
+                      "@id": "CIP116:gov_action_index",
+                      "@type": "CIP116:UInt16"
+                    }
+                  }
+                },
+                "protocol_param_update": {
+                  "@id": "CIP116:protocol_param_update",
+                  "@context": {
+                    "minfee_a": {
+                      "@id": "CIP116:minfee_a",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "minfee_b": {
+                      "@id": "CIP116:minfee_b",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "max_block_body_size": {
+                      "@id": "CIP116:max_block_body_size",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "max_tx_size": {
+                      "@id": "CIP116:max_tx_size",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "max_block_header_size": {
+                      "@id": "CIP116:max_block_header_size",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "key_deposit": {
+                      "@id": "CIP116:key_deposit",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "pool_deposit": {
+                      "@id": "CIP116:pool_deposit",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "max_epoch": {
+                      "@id": "CIP116:max_epoch",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "n_opt": {
+                      "@id": "CIP116:n_opt",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "pool_pledge_influence": {
+                      "@id": "CIP116:pool_pledge_influence",
+                      "@type": "CIP116:UnitInterval"
+                    },
+                    "expansion_rate": {
+                      "@id": "CIP116:expansion_rate",
+                      "@type": "CIP116:UnitInterval"
+                    },
+                    "treasury_growth_rate": {
+                      "@id": "CIP116:treasury_growth_rate",
+                      "@type": "CIP116:UnitInterval"
+                    },
+                    "d": {
+                      "@id": "CIP116:d",
+                      "@type": "CIP116:UnitInterval"
+                    },
+                    "protocol_version": {
+                      "@id": "CIP116:protocol_version",
+                      "@context": {
+                        "major": {
+                          "@id": "CIP116:major"
+                        },
+                        "minor": {
+                          "@id": "CIP116:minor"
+                        }
+                      }
+                    },
+                    "min_pool_cost": {
+                      "@id": "CIP116:min_pool_cost",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "ada_per_utxo_byte": {
+                      "@id": "CIP116:ada_per_utxo_byte",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "cost_models": {
+                      "@id": "CIP116:cost_models",
+                      "@context": {
+                        "plutus_v1": {
+                          "@id": "CIP116:plutus_v1",
+                          "@container": "@list",
+                          "@type": "CIP116:Int128"
+                        },
+                        "plutus_v2": {
+                          "@id": "CIP116:plutus_v2",
+                          "@container": "@list",
+                          "@type": "CIP116:Int128"
+                        },
+                        "plutus_v3": {
+                          "@id": "CIP116:plutus_v3",
+                          "@container": "@list",
+                          "@type": "CIP116:Int128"
+                        }
+                      }
+                    },
+                    "execution_costs": {
+                      "@id": "CIP116:execution_costs",
+                      "@type": "CIP116:ExUnitPrices"
+                    },
+                    "max_tx_ex_units": {
+                      "@id": "CIP116:max_tx_ex_units",
+                      "@type": "CIP116:ExUnits",
+                      "@context": {
+                        "mem": {
+                          "@id": "CIP116:mem",
+                          "@type": "CIP116:UInt64"
+                        },
+                        "steps": {
+                          "@id": "CIP116:steps",
+                          "@type": "CIP116:UInt64"
+                        }
+                      }
+                    },
+                    "max_block_ex_units": {
+                      "@id": "CIP116:max_block_ex_units",
+                      "@type": "CIP116:ExUnits",
+                      "@context": {
+                        "mem": {
+                          "@id": "CIP116:mem",
+                          "@type": "CIP116:UInt64"
+                        },
+                        "steps": {
+                          "@id": "CIP116:steps",
+                          "@type": "CIP116:UInt64"
+                        }
+                      }
+                    },
+                    "max_value_size": {
+                      "@id": "CIP116:max_value_size",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "collateral_percentage": {
+                      "@id": "CIP116:collateral_percentage",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "max_collateral_inputs": {
+                      "@id": "CIP116:max_collateral_inputs",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "pool_voting_thresholds": {
+                      "@id": "CIP116:pool_voting_thresholds",
+                      "@type": "CIP116:PoolVotingThresholds"
+                    },
+                    "drep_voting_thresholds": {
+                      "@id": "CIP116:drep_voting_thresholds",
+                      "@type": "CIP116:DRepVotingThresholds"
+                    },
+                    "committee_min_size": {
+                      "@id": "CIP116:committee_min_size",
+                      "@type": "CIP116:UInt16"
+                    },
+                    "committee_max_term_length": {
+                      "@id": "CIP116:committee_max_term_length",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "gov_action_lifetime": {
+                      "@id": "CIP116:gov_action_lifetime",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "gov_action_deposit": {
+                      "@id": "CIP116:gov_action_deposit",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "drep_deposit": {
+                      "@id": "CIP116:drep_deposit",
+                      "@type": "CIP116:UInt64"
+                    },
+                    "drep_activity": {
+                      "@id": "CIP116:drep_activity",
+                      "@type": "CIP116:UInt32"
+                    },
+                    "min_fee_ref_script_cost_per_byte": {
+                      "@id": "CIP116:min_fee_ref_script_cost_per_byte",
+                      "@type": "CIP116:NonnegativeInterval"
+                    }
+                  }
+                },
+                "policy_hash": {
+                  "@id": "CIP116:policy_hash",
+                  "@type": "CIP116:ScriptHash"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "authors": {
+      "@id": "CIP100:authors",
+      "@container": "@set",
+      "@context": {
+        "name": "http://xmlns.com/foaf/0.1/name",
+        "witness": {
+          "@id": "CIP100:witness",
+          "@context": {
+            "witnessAlgorithm": "CIP100:witnessAlgorithm",
+            "publicKey": "CIP100:publicKey",
+            "signature": "CIP100:signature"
+          }
+        }
+      }
+    }
+  },
+  "authors": [
+    {
+      "name": "Intersect",
+      "witness": {
+        "witnessAlgorithm": "ed25519",
+        "publicKey": "05568f86955e65c1a59df5ac1985449b167c3828dccd00b3da9df36a1cf1c743",
+        "signature": "24b6b81a140dd9e7f2973109bd096fb733b9be148a621a7c38a34f1955d6db4743ac7402770a2a701915604765ccf1eb424735e06656ba25c76aecd766109d06"
+      }
+    }
+  ],
+  "hashAlgorithm": "blake2b-256",
+  "body": {
+    "title": "Revert Plutus Memory Limits and minPoolCost to Mainnet settings",
+    "abstract": "This governance action proposes reverting the Plutus memory limits and minPool cost on Preview and Preprod to their previous values, matching the current Mainnet parameters.\n\nThe increase on Plutus memory limits was previously approved and enacted on both Preview and PreProd as part 2 of a cumulative increase of 25% following the previously enacted Preview, PreProd and Mainnet values.  \nBundled with this proposal was the decrease of the minPoolCost to 75 ada.\n\nThese bundled changes were approved and enacted on Preview via [`gov_action1m48mcctgp0tl508e0kq4hha02j7fsukjl5xx7h5mmwr0aupxp3gsqjwupe3`](https://preview.cardanoscan.io/govAction/gov_action1m48mcctgp0tl508e0kq4hha02j7fsukjl5xx7h5mmwr0aupxp3gsqjwupe3) and Preprod via [`gov_action1ueq7eqptkyy7z58fyrrvqwr7shewl5cfgjjx6zxssgftme2q76wqqvxkqlu`](https://preprod.cardanoscan.io/govAction/gov_action1ueq7eqptkyy7z58fyrrvqwr7shewl5cfgjjx6zxssgftme2q76wqqvxkqlu) but were not approved on Mainnet [`gov_action14dr5yg75pchr2sz42djtuflpvx5qnsek29qg7s7cft8lzrqt5vrqqtqntpk`](https://cardanoscan.io/govAction/gov_action14dr5yg75pchr2sz42djtuflpvx5qnsek29qg7s7cft8lzrqt5vrqqtqntpk)",
+    "motivation": "The proposed increase to Plutus memory limits and decrease minPoolCost were implemented on Preview and Preprod. However, the corresponding governance action on Mainnet did not pass.\n\nTo maintain consistency across networks, the memory limits and minPoolCost on Preview and Preprod will be reverted to the values currently in effect on Mainnet.",
+    "rationale": "This action will *decrease* the following Plutus memory limits:\n\n* `maxTxExecutionUnits[memory]`: from 17,500,000 to 16,500,000 units.  \n* `maxBlockExecutionUnits[memory]`: from 77,500,000 to 72,000,000 units.\n\nand *increase* `minPoolCost`: from 75 ada (75,000,000 lovelace) to 170 ada (170,000,000 lovelace).\n\nThese changes will restore the previous memory limits and minPoolCost settings and ensure consistency between Preview, Preprod and Mainnet in line with the Technical Steering Committee's endorsement.\n\nAligning Preview and Preprod with Mainnet ensures that testing and validation take place under the same Plutus execution limits used in production. This provides more predictable results for developers and helps identify potential execution-limit issues before changes are deployed to Mainnet.",
+    "references": [
+      {
+        "@type": "Other",
+        "label": "Preview: Reduce minPoolCost to 75 ada and increase Plutus Memory Limits (Part 2)",
+        "uri": "https://preview.cardanoscan.io/govAction/gov_action1m48mcctgp0tl508e0kq4hha02j7fsukjl5xx7h5mmwr0aupxp3gsqjwupe3"
+      },
+      {
+        "@type": "Other",
+        "label": "PreProd: Reduce minPoolCost to 75 ada and increase Plutus Memory Limits (Part 2)",
+        "uri": "https://preprod.cardanoscan.io/govAction/gov_action1ueq7eqptkyy7z58fyrrvqwr7shewl5cfgjjx6zxssgftme2q76wqqvxkqlu"
+      },
+      {
+        "@type": "Other",
+        "label": "Mainnet: Reduce minPoolCost to 75 ada and increase Plutus Memory Limits (Part 2)",
+        "uri": "https://cardanoscan.io/govAction/gov_action14dr5yg75pchr2sz42djtuflpvx5qnsek29qg7s7cft8lzrqt5vrqqtqntpk"
+      },
+      {
+        "@type": "Other",
+        "label": "TSC Meeting Minutes Recommending Reverting Changes",
+        "uri": "https://committees.docs.intersectmbo.org/intersect-technical-steering-committee/meeting-minutes/2026-tsc-meeting-minutes/meeting-minutes-september-16-2026"
+      }
+    ],
+    "onChain": {
+      "deposit": "1000000000",
+      "reward_account": "stake_test1uqgykl0j0tdn689syxuasmg35hfjaqnd06t2fav38r7fyqcc0w7lk",
+      "gov_action": {
+        "tag": "parameter_change_action",
+        "gov_action_id": {
+          "transaction_id": "dd4fbc61680bd7fa3cf97d815bdfaf54bc9872d2fd0c6f5e9bdb86fef0260c51",
+          "gov_action_index": "0"
+        },
+        "protocol_param_update": {
+          "min_pool_cost": "170000000",
+          "max_block_ex_units": {
+            "mem": "72000000",
+            "steps": "20000000000"
+          },
+          "max_tx_ex_units": {
+            "mem": "16500000",
+            "steps": "10000000000"
+          }
+        },
+        "policy_hash": "fa24fb305126805cf2164c161d852a0e7330cf988f1fe558cf7d4a64"
+      }
+    }
+  }
+}

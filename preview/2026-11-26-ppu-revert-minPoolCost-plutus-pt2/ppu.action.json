@@ -1,0 +1,34 @@
+{
+    "anchor": {
+        "dataHash": "dff092996943deb80bd27c5a9d2cbe8bca0a2f233f9075637ee8be38120bc5dd",
+        "url": "ipfs://bafkreidq2j2mmdp2hu42w4brzzvxzuttxqpvmydo6kwb2nry3rylbjcrdy"
+    },
+    "deposit": 1000000000,
+    "governance action": {
+        "contents": [
+            {
+                "govActionIx": 0,
+                "txId": "dd4fbc61680bd7fa3cf97d815bdfaf54bc9872d2fd0c6f5e9bdb86fef0260c51"
+            },
+            {
+                "maxBlockExecutionUnits": {
+                    "memory": 72000000,
+                    "steps": 20000000000
+                },
+                "maxTxExecutionUnits": {
+                    "memory": 16500000,
+                    "steps": 10000000000
+                },
+                "minPoolCost": 170000000
+            },
+            "fa24fb305126805cf2164c161d852a0e7330cf988f1fe558cf7d4a64"
+        ],
+        "tag": "ParameterChange"
+    },
+    "return address": {
+        "credential": {
+            "keyHash": "104b7df27adb3d1cb021b9d86d11a5d32e826d7e96a4f59138fc9203"
+        },
+        "network": "Testnet"
+    }
+}
