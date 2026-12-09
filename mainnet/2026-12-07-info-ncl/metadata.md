@@ -4,17 +4,17 @@
 
 ## Abstract
 
-This info action, part of the Cardano Ecosystem Budget Process (CEBP) effort, proposes a Net Change Limit (NCL) at 500,000,000 ada for 2027 (500,000,000,000,000 lovelace), valid from epoch 683 (starting 29 January 2027, 21:44:51 UTC) to epoch 755 (ending 29 January 2028, 21:44:51 UTC) (inclusive), the buffer period between the expiration of this info action and the start of the NCL will allow DReps to familiarize themselves with the new NCL structure, enabling them to make better-informed decisions on future withdrawals.
+This info action, part of the Cardano Ecosystem Budget Process (CEBP) effort, proposes a Net Change Limit (NCL) at 520,000,000 ada for 2027 (520,000,000,000,000 lovelace), valid from epoch 683 (starting 29 January 2027, 21:44:51 UTC) to epoch 755 (ending 29 January 2028, 21:44:51 UTC) (inclusive), the buffer period between the expiration of this info action and the start of the NCL will allow DReps to familiarize themselves with the new NCL structure, enabling them to make better-informed decisions on future withdrawals.
 
 Additionally, the info action divides the NCL into seven domains, each with its own spending cap. Every treasury withdrawal in 2027 should state which domain it draws from, and counts against that domain’s cap.
 
-According to Constitution guardrail TREASURY-02A this NCL replaces the NCL in effect at the time of activation Gov.Action ID: [gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq](https://explorer.cardano.org/governance-action?id=a75645e0871f3dbb6207df867d9bd6a1a3a5befa40d68df6da651db4d6607fbf00)
+If agreed by DReps under guardrail TREASURY-01a, this NCL replaces the NCL currently in effect from the start of epoch 683. Withdrawals enacted before epoch 683 do not count toward this limit. Gov.Action ID: [gov_action15atytcy8ru7mkcs8m7r8mx7k5x36t0h6grtgmak6v5wmf4nq07lsqhakceq](https://explorer.cardano.org/governance-action?id=a75645e0871f3dbb6207df867d9bd6a1a3a5befa40d68df6da651db4d6607fbf00)
 
 ## Motivation
 
 The first two years of Cardano's on-chain governance have surfaced key challenges regarding treasury funding allocation. DReps have frequently highlighted the sheer volume, complexity, and lack of comparability of funding requests as significant hurdles. This information overload, combined with a lack of curated domain expertise, creates a high risk of capital misallocation and DRep fatigue.
 
-The economic environment in which Cardano enters 2027 further reinforces the need for greater strategic prioritization. The declining US dollar value of ada has significantly reduced the purchasing power of the Cardano treasury. Based on prevailing exchange rates at the time of submission, the 2025 NCL of 350 million ada represented an indicative value of approximately USD 256 million, while the combined 2026 NCL allocations of 500 million ada represented approximately USD 159 million at the time of submission. At an illustrative exchange rate of USD 0.15 per ada, a 2027 NCL of 500 million ada would represent USD 75 million, approximately 71% lower than in 2025 and 53% lower than in 2026, despite maintaining the same nominal ada allocation as 2026. The NCL is a ceiling, not a spending target, and does not account for inflows. Even if a 500 million ada NCL were fully used, about 245 million ada in projected 2027 inflows would leave the treasury, which holds about 1.44 billion ada at the time of drafting, at roughly 1.18 billion ada. That is a net reduction of about 255 million ada.
+The economic environment in which Cardano enters 2027 further reinforces the need for greater strategic prioritization. The declining US dollar value of ada has significantly reduced the purchasing power of the Cardano treasury. Based on prevailing exchange rates at the time of submission, the 2025 NCL of 350 million ada represented an indicative value of approximately USD 256 million, while the combined 2026 NCL allocations of 500 million ada represented approximately USD 159 million at the time of submission. At an illustrative exchange rate of USD 0.15 per ada, a 2027 NCL of 520 million ada would represent USD 78 million, approximately 70% lower than in 2025 and 51% lower than in 2026, despite maintaining a similar nominal ada allocation as 2026. The NCL is a ceiling, not a spending target, and does not account for inflows. Even if a 520 million ada NCL were fully used, about 245 million ada in projected 2027 inflows would leave the treasury, which holds about 1.44 billion ada at the time of drafting, at roughly 1.16 billion ada. That is a projected net reduction of about 275 million ada.
 
 Alongside these economic considerations, historical treasury expenditure and feedback from DReps and the wider community point toward the need to continue prioritizing adoption and ecosystem growth. At the same time, rapid advances in artificial intelligence and quantum computing are reshaping the cryptographic threat landscape, reinforcing the importance of cryptographic agility and preparing Cardano for a post-quantum future. Continuing to place greater strategic emphasis on adoption and growth in 2027, while ensuring the network remains secure, resilient, adaptable, and competitive in a rapidly evolving technological landscape, will be important to Cardano's long-term economic sustainability.
 
@@ -32,11 +32,11 @@ A separate info action will be submitted on-chain to propose complementary proce
 
 To solve the challenges of unstructured treasury withdrawals, this proposed 2027 structure divides ecosystem spending into key distinct categories, or "Domains", each assigned a recommended spending cap within the overarching NCL. This approach helps create clearer fiscal boundaries for ecosystem spending for DReps to choose to observe when approving withdrawals, while leaving room for further improvements and iterations at a later stage. This may include the possibility for DReps to approve Stewards or other ecosystem specialists to provide guidance on domains at a later date.
 
-The proposed domain allocations are indicative and intended to support prioritization and informed decision-making at the outset of the 12-month NCL period. They do not restrict the ability of DReps or proposers to respond to emerging opportunities, changing priorities, or ecosystem needs throughout the year. DReps shall track cumulative spending within each domain to ensure that treasury withdrawals remain within the applicable domain spending cap. From a constitutional perspective, this Info Action does not create additional constitutional requirements for treasury withdrawals and it is only the overall NCL of 500,000,000 ada (500,000,000,000,000 lovelace) that should be considered.
+The proposed domain allocations are indicative and intended to support prioritization and informed decision-making at the outset of the 12-month NCL period. They do not restrict the ability of DReps or proposers to respond to emerging opportunities, changing priorities, or ecosystem needs throughout the year. DReps shall track cumulative spending within each domain to ensure that treasury withdrawals remain within the applicable domain spending cap. From a constitutional perspective, this Info Action does not create additional constitutional requirements for treasury withdrawals and it is only the overall NCL of 520,000,000 ada (520,000,000,000,000 lovelace) that should be considered.
 
 ### **What this info action approves**
 
-* A 2027 Net Change Limit of 500,000,000 ada (500,000,000,000,000 lovelace), valid from epoch 683 to epoch 755 (inclusive).  
+* A 2027 Net Change Limit of 520,000,000 ada (520,000,000,000,000 lovelace), valid from epoch 683 to epoch 755 (inclusive).  
 * The division of the 2027 NCL into seven domains, with the scope and spending cap of each as set out below.  
 * The scope and core objectives for each domain.  
 * Encouraging alignment between 2027 treasury withdrawals and the domains, with associated expenditure reflected against the respective domain caps wherever possible.
@@ -57,14 +57,14 @@ Withdrawals should serve the key objectives set out under each domain. A treasur
 
 | Domain | Spending cap (ada) | Approx. USD at $0.15/ada | Percentage of NCL |
 | :---- | :---- | :---- | :---- |
-| Adoption & Ecosystem Growth | 252,000,000 | $37,800,000.00 | 50% |
-| Core Development & Maintenance | 130,000,000 | $19,500,000.00 | 26% |
-| Marketing, Analysts & Events | 38,000,000 | $5,700,000.00 | 8% |
+| Adoption & Ecosystem Growth | 252,000,000 | $37,800,000.00 | 48% |
+| Core Development & Maintenance | 150,000,000 | $22,500,000.00 | 29% |
+| Marketing, Analysts & Events | 38,000,000 | $5,700,000.00 | 7% |
 | Open Contributions | 35,000,000 | $5,250,000.00 | 7% |
 | Governance Coordination | 24,000,000 | $3,600,000.00 | 5% |
 | Applied Research | 15,000,000 | $2,250,000.00 | 3% |
 | Developer Support | 6,000,000 | $900,000.00 | 1% |
-| **Total (2027 NCL)** | **500,000,000** | **$75,000,000.00** |  |
+| **Total (2027 NCL)** | **520,000,000** | **$78,000,000.00** | |
 
 Each domain below provides indicative, non-exhaustive examples of what is in- and out-of-scope, and key objectives, to guide proposers and support DRep decision-making. These examples are not intended to establish funding eligibility criteria or preclude the consideration of proposals that fall outside the suggested scope.
 
@@ -72,7 +72,7 @@ Each domain below provides indicative, non-exhaustive examples of what is in- an
 
 **Spending cap:** 252,000,000 ada
 
-**Percentage of NCL:** 50%
+**Percentage of NCL:** 48%
 
 Funds initiatives that drive sustainable network adoption, economic activity and ecosystem growth, while strengthening the capabilities and conditions that enable them.
 
@@ -93,7 +93,7 @@ Funds initiatives that drive sustainable network adoption, economic activity and
 
 **Key Objectives**
 
-| | Objective |
+|  | Objective |
 | :---- | :---- |
 | DeFi Competitiveness & Liquidity | Increase the competitiveness of Cardano's DeFi ecosystem by closing gaps in the DeFi products and primitives available and keeping up with global DeFi trends including institutional use, improving access to sustainable liquidity, reducing the cost of trading and lending, and attracting greater participation from users and external capital providers. |
 | Institutional & Enterprise Adoption | Increase real-world adoption of Cardano by enabling more institutions, businesses and public bodies to deploy and sustain production services, supporting recurring on-chain activity and bringing new assets and economic value into the ecosystem. |
@@ -108,9 +108,9 @@ Funds initiatives that drive sustainable network adoption, economic activity and
 
 #### **2. Core Development & Maintenance**
 
-**Spending cap:** 130,000,000 ada
+**Spending cap:** 150,000,000 ada
 
-**Percentage of NCL:**  26%
+**Percentage of NCL:**  29%
 
 Funds the engineering work that maintains and evolves the Cardano protocol and network, improving its resilience, security, performance and interoperability.
 
@@ -148,7 +148,7 @@ Funds the engineering work that maintains and evolves the Cardano protocol and n
 
 **Spending cap:** 38,000,000 ada
 
-**Percentage of NCL:** 8%
+**Percentage of NCL:** 7%
 
 Funds initiatives that strengthen Cardano's awareness, credibility and market engagement, while improving the visibility, transparency and understanding of ecosystem performance.
 
@@ -203,7 +203,7 @@ Funds initiatives that maintain and strengthen Cardano's governance system, enab
 **Examples of what’s in scope (non-exhaustive list):**
 
 * On-chain governance infrastructure and core participation tools (Wallet, register, delegate, vote, view and submit actions)  
-* DRep tooling and education
+* DRep tooling and education  
 * Constitutional amendment process (CAP), including hosting and facilitation  
 * Constitutional Committee operational support  
 * Governance incentive design, piloting and evaluation  
@@ -221,7 +221,7 @@ Funds initiatives that maintain and strengthen Cardano's governance system, enab
 | | Objective |
 | :---- | :---- |
 | Accessible & Reliable Governance Participation | Improve the accessibility, reliability and usability of Cardano's governance participation mechanisms, enabling DReps, SPOs, CC members and ADA holders to participate effectively in governance without unnecessary technical or operational barriers, including the cold-key and notification problems that keep SPOs from voting. |
-| Meaningful, Qualified & Distributed Governance Participation | Increase meaningful participation, improve the quality of governance decisions, and spread voting power more widely, by making delegation easy to revisit and by designing governance incentives and power limits together. |
+| Meaningful, Qualified & Distributed Governance Participation | Increase meaningful participation, improve the quality of governance decisions, and spread voting power more widely, by making delegation easy to revisit and by designing governance incentives and power limits together.  |
 | Governance Decision Resilience | Strengthen the resilience and representativeness of Cardano's governance decisions by advancing mechanisms that account for voter participation and provide ADA holders with greater control over their delegated voting power. |
 | Effective & Transparent Treasury Governance | Improve the predictability, coordination and transparency of Cardano's treasury governance by establishing more structured funding cycles that support informed decision-making, public accountability and effective participation. |
 | Strengthen Treasury Accountability | Make the assessment and oversight of funded Treasury withdrawals more transparent, better documented and less dependent on any single institution. Qualified administrators, auditors, milestone reviewers and subject-matter experts should be able to compete for oversight assignments under published selection criteria, with comparable access to the records each assignment requires. |
@@ -256,7 +256,7 @@ Funds research that advances Cardano's technological capabilities, security and 
 
 **Key Objectives**
 
-|  | Objective |
+| | Objective |
 | :---- | :---- |
 | Security and resilience research | Strengthen Cardano's security and resilience through rigorous research into material threats and effective mitigations, in particular post-quantum safety and resilience in the age of AI. |
 | Confirmable finality | Allow settlement finality to be confirmed. |
@@ -325,16 +325,14 @@ If you vote No on this info action, we would greatly appreciate your rationale s
 
 ## References
 
-* IPFS 2027 NCL info action - English translation.md  
-* IPFS 2027 NCL info action - Japanese translation.md  
+* [IPFS 2027 NCL info action - Japanese.md](ipfs://bafkreicjmzhpn4xfpby27metrdvw67htsirkfmwspk63fhjc7kghz7tfsq)  
 * [DRep Talk Consultation Post](https://dreptalk.com/t/a-more-strategic-2027-cardano-budget-approach-released-for-d-jgsvng/)  
 * [Cardano 2030](https://product.cardano.intersectmbo.org/vision/strategy-2030/)  
-* [IPFS 2027 Objectives Details.md](ipfs://bafkreidkzpxy66hvux2s6drc7kpdl2ajs44xs2hn5nhaf2dl7yb4mjqcm4)
-* 2027 Objectives on CPC website  
-* [Enacted Cardano Constitution v2.4](https://ipfs.blockfrost.dev/ipfs/bafkreih62pydt57supou6dn5lqbf5klr7xu4xi2rrs7tl3thaufiqmvo24)
+* [IPFS 2027 Objectives Details.md](ipfs://bafkreidkzpxy66hvux2s6drc7kpdl2ajs44xs2hn5nhaf2dl7yb4mjqcm4)  
+* [2027 Objectives on CPC website](https://product.cardano.intersectmbo.org/2027%20Objectives/2027%20Objectives%20Framework)  
+* [Enacted Cardano Constitution v2.4](ipfs://bafkreieyuknozbtewyurfqoagvplvykadn6a4u6wglupavdz46bbsnnl6e)
 
 ## **Authors**
 
 * Cardano Foundation  
 * Intersect
-
