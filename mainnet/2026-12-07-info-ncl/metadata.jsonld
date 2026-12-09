@@ -77,8 +77,8 @@
     "references": [
       {
         "@type": "Other",
-        "label": "IPFS 2027 NCL info action - Japanese.md",
-        "uri": "ipfs://bafkreicjmzhpn4xfpby27metrdvw67htsirkfmwspk63fhjc7kghz7tfsq"
+        "label": "IPFS 2027 NCL info action - Japanese.pdf",
+        "uri": "ipfs://bafybeifse53u5kljtvmdpaes73cfvam4ljijvlqkncugta5ak44czctmse"
       },
       {
         "@type": "Other",
@@ -107,7 +107,7 @@
       }
     ],
     "onChain": {
-      "deposit": "100000000000",
+      "deposit": "1000000000",
       "reward_account": "stake1uyvjdz9rxsfsmv44rtk75k2rqyqskrga96dgdfrqjvjjpwsefcjnp",
       "gov_action": {
         "tag": "info_action"

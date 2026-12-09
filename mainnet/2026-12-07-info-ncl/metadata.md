@@ -325,7 +325,7 @@ If you vote No on this info action, we would greatly appreciate your rationale s
 
 ## References
 
-* [IPFS 2027 NCL info action - Japanese.md](ipfs://bafkreicjmzhpn4xfpby27metrdvw67htsirkfmwspk63fhjc7kghz7tfsq)  
+* [IPFS 2027 NCL info action - Japanese.pdf](ipfs://bafybeifse53u5kljtvmdpaes73cfvam4ljijvlqkncugta5ak44czctmse)  
 * [DRep Talk Consultation Post](https://dreptalk.com/t/a-more-strategic-2027-cardano-budget-approach-released-for-d-jgsvng/)  
 * [Cardano 2030](https://product.cardano.intersectmbo.org/vision/strategy-2030/)  
 * [IPFS 2027 Objectives Details.md](ipfs://bafkreidkzpxy66hvux2s6drc7kpdl2ajs44xs2hn5nhaf2dl7yb4mjqcm4)  
