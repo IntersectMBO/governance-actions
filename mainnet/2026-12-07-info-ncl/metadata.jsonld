@@ -67,7 +67,24 @@
       }
     }
   },
-  "authors": [],
+  "authors": [
+    {
+      "name": "Cardano Foundation",
+      "witness": {
+        "witnessAlgorithm": "CIP-0008",
+        "publicKey": "a535adf6786e2f8cd4bb7451e9f5b6368a037b8ed42f35b8446fb8946b7d153d",
+        "signature": "845846a201276761646472657373583901acb2792c1cb10724327852ac8d03f870732c5bc8e10c22a8b80991411ef0ec112a3c73539566bde6b6abe41bb79191c1baa69edfcb0581f2a166686173686564f45820d49257e66e6333b50f53c914c026fec8b236aad8253ec7b46c49807397fca24a58408ed9e6e45e1c33648e6c1eb52eb878adbb584077cbcd148dff1d73b756526046ed97a9dab445b1ba104b1602274ba527f4b35e27014ae5fc3bc87767476fa30a"
+      }
+    },
+    {
+      "name": "Intersect",
+      "witness": {
+        "witnessAlgorithm": "ed25519",
+        "publicKey": "05568f86955e65c1a59df5ac1985449b167c3828dccd00b3da9df36a1cf1c743",
+        "signature": "96720937d26ef4ea42ce4b1f1116f040ebac92df4aaa57a74dd33bbf48f8fbbc1ad58464c7e2c903677e8b46fe2ca49a9558bbd9760faedbb361021a89412e08"
+      }
+    }
+  ],
   "hashAlgorithm": "blake2b-256",
   "body": {
     "title": "2027 Net Change Limit (NCL) and Domain Spending Allocations",
