@@ -107,7 +107,7 @@
       }
     ],
     "onChain": {
-      "deposit": "1000000000",
+      "deposit": "100000000000",
       "reward_account": "stake1uyvjdz9rxsfsmv44rtk75k2rqyqskrga96dgdfrqjvjjpwsefcjnp",
       "gov_action": {
         "tag": "info_action"
