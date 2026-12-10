@@ -1,0 +1,16 @@
+{
+    "anchor": {
+        "dataHash": "68e35fff05546172db47e2bf4be3cdcbe24febecda4799a2f13783ab3eaaa42d",
+        "url": "ipfs://bafkreiaxcnlpyeyt6jjwyk2kogk4dtyuwtefcb3l4phir4jvedcemh4rim"
+    },
+    "deposit": 100000000000,
+    "governance action": {
+        "tag": "InfoAction"
+    },
+    "return address": {
+        "credential": {
+            "keyHash": "192688a334130db2b51aedea594301010b0d1d2e9a86a460932520ba"
+        },
+        "network": "Mainnet"
+    }
+}
