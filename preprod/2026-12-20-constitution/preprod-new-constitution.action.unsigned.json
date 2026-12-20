@@ -1,0 +1,72 @@
+{
+    "auxiliary scripts": null,
+    "certificates": null,
+    "collateral inputs": [],
+    "currentTreasuryValue": null,
+    "datums": [],
+    "era": "Conway",
+    "fee": "186533 Lovelace",
+    "governance actions": [
+        {
+            "anchor": {
+                "dataHash": "cd9c004475afc630520ca24497a72683643263ba6cfea9745402e6e7947d11ab",
+                "url": "ipfs://bafkreibepmei7d3hlmxtmbrgeu7ibt6rnviduoxravaof6n2thrlnb227e"
+            },
+            "deposit": 1000000000,
+            "governance action": {
+                "contents": [
+                    null,
+                    {
+                        "anchor": {
+                            "dataHash": "0caef103dc5996c6308e1cceb3911825d480fa552676277ef66b7481faea7cc2",
+                            "url": "ipfs://bafkreiegaucyv3cvg7kleoc4aokdtq4wdosif32fqva2eg4kz4sknsjchi"
+                        },
+                        "script": "e623a8691d4dbff81fac6c1c231d0482f1f20a9e6afe4d021b104977"
+                    }
+                ],
+                "tag": "NewConstitution"
+            },
+            "return address": {
+                "credential": {
+                    "keyHash": "03b56d5e7eccb77c96ddfb017186f4ddd7a5ed58698be6a3a880a984"
+                },
+                "network": "Testnet"
+            }
+        }
+    ],
+    "inputs": [
+        "7372beb45933ec8fa79d2352f3483832df8e746ccec7831ac54a26a7f238603b#3"
+    ],
+    "metadata": null,
+    "mint": null,
+    "outputs": [
+        {
+            "address": "addr_test1qrys567s5980fusn6q9f4cvn75ga0nrakxyrs2jercn6kmqrk4k4ulkvka7fdh0mq9ccdaxa67j76krf30n282yq4xzqnhtuaq",
+            "address era": "Shelley",
+            "amount": {
+                "lovelace": 248938467
+            },
+            "network": "Testnet",
+            "payment credential key hash": "c90a6bd0a14ef4f213d00a9ae193f511d7cc7db188382a591e27ab6c",
+            "reference script": null,
+            "stake reference": {
+                "stake credential key hash": "03b56d5e7eccb77c96ddfb017186f4ddd7a5ed58698be6a3a880a984"
+            }
+        }
+    ],
+    "redeemers": [],
+    "reference inputs": [],
+    "required signers (payment key hashes needed for scripts)": null,
+    "return collateral": null,
+    "scripts": [],
+    "total collateral": null,
+    "treasuryDonation": 0,
+    "update proposal": null,
+    "validity range": {
+        "lower bound": null,
+        "upper bound": null
+    },
+    "voters": {},
+    "withdrawals": null,
+    "witnesses": []
+}
