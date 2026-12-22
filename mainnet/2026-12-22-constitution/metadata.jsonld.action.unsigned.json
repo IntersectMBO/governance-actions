@@ -1,0 +1,76 @@
+{
+    "auxiliary scripts": null,
+    "certificates": null,
+    "collateral inputs": [],
+    "currentTreasuryValue": null,
+    "datums": [],
+    "era": "Conway",
+    "fee": "189833 Lovelace",
+    "governance actions": [
+        {
+            "anchor": {
+                "dataHash": "a7d9b47ce3131ac8b319ce9f8a14c81d6fb00fcc90aa020f69803bca2ffbf7dc",
+                "url": "ipfs://bafkreibropv6nqulmwrv5vhibkq32lunvejb6lfwhg3aikfq6wkqusgapy"
+            },
+            "deposit": 100000000000,
+            "governance action": {
+                "contents": [
+                    {
+                        "govActionIx": 0,
+                        "txId": "91a79f5c934b7c91e3027736d565080c2b6611fb8484b1156fdf16121fcfb410"
+                    },
+                    {
+                        "anchor": {
+                            "dataHash": "0caef103dc5996c6308e1cceb3911825d480fa552676277ef66b7481faea7cc2",
+                            "url": "ipfs://bafkreiegaucyv3cvg7kleoc4aokdtq4wdosif32fqva2eg4kz4sknsjchi"
+                        },
+                        "script": "e623a8691d4dbff81fac6c1c231d0482f1f20a9e6afe4d021b104977"
+                    }
+                ],
+                "tag": "NewConstitution"
+            },
+            "return address": {
+                "credential": {
+                    "keyHash": "192688a334130db2b51aedea594301010b0d1d2e9a86a460932520ba"
+                },
+                "network": "Mainnet"
+            }
+        }
+    ],
+    "inputs": [
+        "0eac374676ca714712fbfb561f460d473c3cd640ed4eefc864c6a402d0d74a6c#0",
+        "f3579d24e631e5debd692bdb91f0018ddf3c489c7db925856c94d8a2a472104a#0"
+    ],
+    "metadata": null,
+    "mint": null,
+    "outputs": [
+        {
+            "address": "addr1qyrk4kfujrna4lp2635zztajufcp2kw36vhjt67ur7kd4knpr9phs055mc302vmh3pq4y85h7a6c3ls9g3l5vjlpjtysqfydlq",
+            "address era": "Shelley",
+            "amount": {
+                "lovelace": 9810167
+            },
+            "network": "Mainnet",
+            "payment credential key hash": "076ad93c90e7dafc2ad468212fb2e2701559d1d32f25ebdc1facdada",
+            "reference script": null,
+            "stake reference": {
+                "stake credential key hash": "611943783e94de22f533778841521e97f77588fe05447f464be192c9"
+            }
+        }
+    ],
+    "redeemers": [],
+    "reference inputs": [],
+    "required signers (payment key hashes needed for scripts)": null,
+    "return collateral": null,
+    "scripts": [],
+    "total collateral": null,
+    "treasuryDonation": 0,
+    "update proposal": null,
+    "validity range": {
+        "lower bound": null,
+        "upper bound": null
+    },
+    "voters": {},
+    "withdrawals": null,
+    "witnesses": []
+}
