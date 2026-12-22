@@ -280,7 +280,7 @@ Five changes reach beyond the new parameters and are listed under "Changes to Ex
 * [Guardrails Script implementation and tests (IntersectMBO/plutus pull request 8100)](https://github.com/IntersectMBO/plutus/pull/8100)  
 * [Guardrails Script test report](ipfs://bafybeihep5xh2jcsba4747vjyk5y5gvten6jtgnlemcyq2zc37ar5rgr3e)  
 * [Guardrails Script hash reproduction report](ipfs://bafybeiclhcshdjv7ysbsyqrpi724zanskkvfeijzijakakvgvtfwevaaha)  
-* [Dijkstra protocol-parameter specification](ipfs://bafkreiefa2c43z3a5mpsl6ch4nrl3mh567cyeibednpln5eknbky7uawby)
+* [Dijkstra protocol-parameter specification](ipfs://bafkreih3oehs5ofyodglashtrcgnliw66bwyegopdee2l64jk7b7ryubky)
 * [Dijkstra protocol-parameter specification, version 2.2 (GitHub, commit f064ea3)](https://github.com/CarlosLopezDeLara/dijkstra-constitution-update/blob/f064ea3f80b97747effdfab00e8bb5da7efcecbe/README.md)  
 * [Dijkstra guardrails: where they come from (author's account of the evidence behind the parameter ranges)](ipfs://bafkreigzd5owx3obj72xwj7w7gvycmpxqlwhqpy67jw4zp6qzilqqs5mmm)  
 * [Leios benchmark report, 2026-12-01 (100 kB and 1 MB)](https://leios.cardano-scaling.org/benchmarks/leios-100k1m-374B-2026-12-01.html)  
