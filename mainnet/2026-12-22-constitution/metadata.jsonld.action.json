@@ -1,0 +1,29 @@
+{
+    "anchor": {
+        "dataHash": "a7d9b47ce3131ac8b319ce9f8a14c81d6fb00fcc90aa020f69803bca2ffbf7dc",
+        "url": "ipfs://bafkreibropv6nqulmwrv5vhibkq32lunvejb6lfwhg3aikfq6wkqusgapy"
+    },
+    "deposit": 100000000000,
+    "governance action": {
+        "contents": [
+            {
+                "govActionIx": 0,
+                "txId": "91a79f5c934b7c91e3027736d565080c2b6611fb8484b1156fdf16121fcfb410"
+            },
+            {
+                "anchor": {
+                    "dataHash": "0caef103dc5996c6308e1cceb3911825d480fa552676277ef66b7481faea7cc2",
+                    "url": "ipfs://bafkreiegaucyv3cvg7kleoc4aokdtq4wdosif32fqva2eg4kz4sknsjchi"
+                },
+                "script": "e623a8691d4dbff81fac6c1c231d0482f1f20a9e6afe4d021b104977"
+            }
+        ],
+        "tag": "NewConstitution"
+    },
+    "return address": {
+        "credential": {
+            "keyHash": "192688a334130db2b51aedea594301010b0d1d2e9a86a460932520ba"
+        },
+        "network": "Mainnet"
+    }
+}
