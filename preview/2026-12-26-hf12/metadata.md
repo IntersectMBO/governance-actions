@@ -8,9 +8,9 @@ Hard Fork to Protocol Version 12 (Dijkstra Era Hard Fork)
 
 ## Abstract
 
-We propose to upgrade Cardano Mainnet to Protocol Version 12. This upgrade will be achieved via a Hard Fork that will bring us to the Dijkstra ledger era. Following the upgrade:
+We propose to upgrade Cardano Preview to Protocol Version 12. This upgrade will be achieved via a Hard Fork that will bring us to the Dijkstra ledger era. Following the upgrade:
 
-1. The Cardano mainnet protocol will be upgraded to Major Version 12 and Minor Version 0.  
+1. The Cardano preview protocol will be upgraded to Major Version 12 and Minor Version 0.  
 2. The ledger will transition from the Conway era to the Dijkstra era.  
 3. Ouroboros Linear Leios ([CIP-0164](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0164)) will be activated, allowing higher transaction throughput, which can be raised further through later protocol parameter updates.  
 4. Nested transactions ([CIP-0118](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0118)), guard scripts ([CIP-0112](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0112)) and ada deposits into account addresses ([CIP-0159, phase 1](https://github.com/cardano-foundation/CIPs/tree/master/CIP-0159#phase-1-ada-support)) will be available.  
@@ -214,7 +214,7 @@ The major protocol version will change from 11 to 12.
 
 #### Consistency with HARDFORK-04a
 
-The stake pool upgrade status will need to be determined prior to ratification of the governance action. If insufficient stake pools by stake have been upgraded, the action should not be ratified. The minimum node version that supports Protocol Version 12 is [Cardano Node 12.0.1](https://github.com/IntersectMBO/cardano-node/releases/tag/12.0.1). It is the first release that follows the hard fork to Protocol Version 12 without experimental settings.
+The stake pool upgrade status will need to be determined prior to ratification of the governance action. If insufficient stake pools by stake have been upgraded, the action should not be ratified.The minimum recommended node version for the Protocol Version 12 hard fork on Preview is [Cardano Node 12.0.1](https://github.com/IntersectMBO/cardano-node/releases/tag/12.0.1), with its accompanying configuration files.
 
 #### Consistency with HARDFORK-05
 
