@@ -123,7 +123,7 @@ Plutus V4 introduces a new script context that exposes the new Dijkstra transact
 
 ### New Protocol Parameters
 
-The hard fork introduces the following protocol parameters. Initial values are taken from the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/mainnet-dijkstra-genesis.json) in Cardano Node 12.0.1.
+The hard fork introduces the following protocol parameters. Initial values are taken from the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/testnet-template-dijkstra.json) in Cardano Node 12.0.1.
 
 **Linear Leios :**
 
@@ -160,7 +160,7 @@ The hard fork introduces the following protocol parameters. Initial values are t
 
 | Parameter | Initial value |
 | :---- | :---- |
-| `plutusV4CostModel` | [Full list in genesis](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/mainnet-dijkstra-genesis.json#L10) |
+| `plutusV4CostModel` | [Full list in genesis](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/testnet-template-dijkstra.json#L24) |
 
 **Pledge leverage**
 
@@ -214,7 +214,7 @@ The major protocol version will change from 11 to 12.
 
 #### Consistency with HARDFORK-04a
 
-The stake pool upgrade status will need to be determined prior to ratification of the governance action. If insufficient stake pools by stake have been upgraded, the action should not be ratified.The minimum recommended node version for the Protocol Version 12 hard fork on Preview is [Cardano Node 12.0.1](https://github.com/IntersectMBO/cardano-node/releases/tag/12.0.1), with its accompanying configuration files.
+The stake pool upgrade status will need to be determined prior to ratification of the governance action. If insufficient stake pools by stake have been upgraded, the action should not be ratified. The minimum recommended node version for the Protocol Version 12 hard fork on Preview is [Cardano Node 12.0.1](https://github.com/IntersectMBO/cardano-node/releases/tag/12.0.1), with its accompanying configuration files.
 
 #### Consistency with HARDFORK-05
 
@@ -224,7 +224,7 @@ Two reference input fee coefficients are set to 0 in the genesis file and are pl
 
 #### Consistency with HARDFORK-06
 
-Initial settings for the new protocol parameters are included in the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/mainnet-dijkstra-genesis.json) shipped with Cardano Node 12.0.1.
+Initial settings for the new protocol parameters are included in the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/testnet-template-dijkstra.json) shipped with Cardano Node 12.0.1.
 
 #### Consistency with HARDFORK-07
 
@@ -232,7 +232,7 @@ No existing protocol parameters are deprecated by this hard fork.
 
 #### Consistency with HARDFORK-08
 
-Plutus V4 is a new Plutus version. Its cost model (`plutusV4CostModel`) is included in the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/mainnet-dijkstra-genesis.json).
+Plutus V4 is a new Plutus version. Its cost model (`plutusV4CostModel`) is included in the [Dijkstra genesis file](https://github.com/IntersectMBO/cardano-node/blob/3d11801b2dbec354dfcd66943981f553a6b0093b/configuration/cardano/testnet-template-dijkstra.json).
 
 ### Reversion Plan
 
