@@ -1,0 +1,26 @@
+{
+    "anchor": {
+        "dataHash": "d25c4dca361d00b44a1b8a50ff53a53f62b32473f4858d50d58b37b6c66f2673",
+        "url": "ipfs://bafkreiaql65ghbufcqebr7ykjh4b4ihqbplqwqmvuq5r5ariwi3n54ntuy"
+    },
+    "deposit": 1000000000,
+    "governance action": {
+        "contents": [
+            {
+                "govActionIx": 0,
+                "txId": "fa2b252c9d645b376ee68f94ea87764dad6510e201726921e0cb733161ca6ef8"
+            },
+            {
+                "major": 12,
+                "minor": 0
+            }
+        ],
+        "tag": "HardForkInitiation"
+    },
+    "return address": {
+        "credential": {
+            "keyHash": "104b7df27adb3d1cb021b9d86d11a5d32e826d7e96a4f59138fc9203"
+        },
+        "network": "Testnet"
+    }
+}

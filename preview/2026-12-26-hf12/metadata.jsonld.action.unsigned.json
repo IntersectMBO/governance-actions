@@ -1,0 +1,72 @@
+{
+    "auxiliary scripts": null,
+    "certificates": null,
+    "collateral inputs": [],
+    "currentTreasuryValue": null,
+    "datums": [],
+    "era": "Conway",
+    "fee": "182485 Lovelace",
+    "governance actions": [
+        {
+            "anchor": {
+                "dataHash": "d25c4dca361d00b44a1b8a50ff53a53f62b32473f4858d50d58b37b6c66f2673",
+                "url": "ipfs://bafkreiaql65ghbufcqebr7ykjh4b4ihqbplqwqmvuq5r5ariwi3n54ntuy"
+            },
+            "deposit": 1000000000,
+            "governance action": {
+                "contents": [
+                    {
+                        "govActionIx": 0,
+                        "txId": "fa2b252c9d645b376ee68f94ea87764dad6510e201726921e0cb733161ca6ef8"
+                    },
+                    {
+                        "major": 12,
+                        "minor": 0
+                    }
+                ],
+                "tag": "HardForkInitiation"
+            },
+            "return address": {
+                "credential": {
+                    "keyHash": "104b7df27adb3d1cb021b9d86d11a5d32e826d7e96a4f59138fc9203"
+                },
+                "network": "Testnet"
+            }
+        }
+    ],
+    "inputs": [
+        "9bc40dfc9710c28994877cc34a0f8cf017b78ae6d80529ace160fe89bd19deb3#0"
+    ],
+    "metadata": null,
+    "mint": null,
+    "outputs": [
+        {
+            "address": "addr_test1qphtuq30j8tvmq0v38l9zye7sun36n6nzyygcc2mqds2sdssfd7ly7km85wtqgdempk3rfwn96px6l5k5n6ezw8ujgps20sdh8",
+            "address era": "Shelley",
+            "amount": {
+                "lovelace": 11150547694
+            },
+            "network": "Testnet",
+            "payment credential key hash": "6ebe022f91d6cd81ec89fe51133e87271d4f5311088c615b0360a836",
+            "reference script": null,
+            "stake reference": {
+                "stake credential key hash": "104b7df27adb3d1cb021b9d86d11a5d32e826d7e96a4f59138fc9203"
+            }
+        }
+    ],
+    "redeemers": [],
+    "reference inputs": [],
+    "required signers (payment key hashes needed for scripts)": null,
+    "return collateral": null,
+    "scripts": [],
+    "total collateral": null,
+    "treasuryDonation": 0,
+    "update proposal": null,
+    "validity range": {
+        "lower bound": null,
+        "upper bound": null
+    },
+    "voters": {},
+    "withdrawals": null,
+    "witnesses": []
+}
