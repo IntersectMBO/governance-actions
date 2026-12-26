@@ -9,8 +9,8 @@
     "governance actions": [
         {
             "anchor": {
-                "dataHash": "a666ea32782e57f798223bd7e1f069af62a20eb5742bd06081b8364388845823",
-                "url": "ipfs://bafkreibxc3hjgrs4q6byppqtvrm7c2h4d7n5ivcdupwbzidhdphzf4seoe"
+                "dataHash": "d25c4dca361d00b44a1b8a50ff53a53f62b32473f4858d50d58b37b6c66f2673",
+                "url": "ipfs://bafkreiaql65ghbufcqebr7ykjh4b4ihqbplqwqmvuq5r5ariwi3n54ntuy"
             },
             "deposit": 1000000000,
             "governance action": {
